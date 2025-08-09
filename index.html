@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard — Freelance App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Freelance App</h1>
+    <nav><a href="index.html">Dashboard</a> | <a href="clients.html">Clients</a> | <a href="invoices.html">Invoices</a></nav>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card">
+        <h3>Total Clients</h3>
+        <p id="total-clients">0</p>
+      </div>
+      <div class="card">
+        <h3>Total Invoices</h3>
+        <p id="total-invoices">0</p>
+      </div>
+      <div class="card">
+        <h3>Total Value</h3>
+        <p id="total-value">$0.00</p>
+      </div>
+      <div class="card">
+        <h3>Paid / Unpaid</h3>
+        <p id="paid-unpaid">0 / 0</p>
+      </div>
+    </section>
+
+    <section id="quote" class="quote-card">
+      <h3>Motivational Quote</h3>
+      <blockquote id="quote-text">Loading…</blockquote>
+      <p id="quote-author"></p>
+    </section>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

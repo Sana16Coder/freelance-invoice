@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clients — Freelance App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Freelance App</h1>
+    <nav><a href="index.html">Dashboard</a> | <a href="clients.html">Clients</a> | <a href="invoices.html">Invoices</a></nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Clients</h2>
+      <form id="client-form">
+        <input type="hidden" id="client-id">
+        <div><label>Name <input id="client-name" required></label></div>
+        <div><label>Email <input id="client-email" type="email" required></label></div>
+        <div><label>Company <input id="client-company"></label></div>
+        <div><label>Notes <textarea id="client-notes"></textarea></label></div>
+        <div>
+          <button id="client-submit" type="submit">Add Client</button>
+          <button id="client-cancel" type="button" style="display:none">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h3>All Clients</h3>
+      <table>
+        <thead><tr><th>Name</th><th>Email</th><th>Company</th><th>Actions</th></tr></thead>
+        <tbody id="clients-tbody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script type="module" src="js/clients.js"></script>
+</body>
+</html>
